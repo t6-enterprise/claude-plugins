@@ -27,6 +27,7 @@ The people who use these screens are finance teams and end users who get no trai
 | Fill the rows of a period and submit them (timesheet, expenses, budget submission) | Period, total against target, grid, save and submit on one screen; a submitted period shows locked | `recipe-entry-workspace` |
 | Fill or edit many rows at once, nothing to submit (budget lines, prices) | Edit directly in the PowerPlanning grid | `recipe-grid-entry` |
 | Work on one record at a time with several fields | Split view: the list stays visible, the form opens beside it | `recipe-record-split` |
+| The same, when the user asks for the form to replace the list or to use the full page | List, then form: the record opens in place of the list and Back returns to it | `recipe-record-form` |
 | Read and act (approve, open, drill) | List with the action on each row | `recipe-read-act` |
 | Decide item by item with the details, or return with a reason | Role workspace: what waits, the open item, its actions | `recipe-role-workspace`, guide `role-workspace` |
 | Follow numbers | Dashboard | `recipe-dashboard` |
@@ -98,7 +99,7 @@ The people who use these screens are finance teams and end users who get no trai
 
 ## With the draft
 
-Say in one line what you used as is, what you built around it, and anything that should be a product request. If the user cannot wait for a product feature, build a CMS workaround, say it is temporary and offer to write the request.
+Say in one line what you used as is, what you built around it, and anything that should be a product request. With a split view, add that the form can replace the list if the user prefers it. If the user cannot wait for a product feature, build a CMS workaround, say it is temporary and offer to write the request.
 
 ## Where to look things up
 
