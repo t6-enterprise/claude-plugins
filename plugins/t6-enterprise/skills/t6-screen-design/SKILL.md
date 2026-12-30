@@ -72,7 +72,7 @@ The people who use these screens are finance teams and end users who get no trai
 
 ## Behaviour
 
-- States: every block has an empty state, a loading state and an error message. With no rows the screen still shows its header, its navigation and its primary action.
+- States: every block has an empty state, a loading state and an error message. A failed read already opens the product's error window. With no rows the screen still shows its header, its navigation and its primary action.
 - Open on what matters now. The default period or filter is the current one, decided by the data source, never "the first item of a list".
 - Load only what the screen shows: filter by the screen's period and the signed-in user, bound history with a time window, and after an action reload only the block that changed.
 - Actions are safe to repeat: a running action blocks a second click and shows progress; a bulk fill puts rows in the grid for review and does not save them; an irreversible step confirms in a dialog that names what it affects.
@@ -83,8 +83,10 @@ The people who use these screens are finance teams and end users who get no trai
 - `d-model` shows text in a `span` or a field, not in a `div`. Give each `d-for` a container of its own: it can remove the element after it.
 - Totals and counts come from the list source: `[TABLE_NAME].Aggregate.Count` and `.Aggregate.Columns.[n].Sum`. Add up rows in the page only for a part of them, such as one status, and only when the list loads every row.
 - A date picker writes to the record while it loads. Set `dc-initialize-model='false'`, or an untouched record counts as changed.
+- While the rows load, show the loader (`ppLoader`) with `d-if='!{{[TABLE_NAME].Rows.length}}'`, and put the class `ppCloak` and `d-cloak='ppCloak'` on every block whose texts or buttons depend on the rows, or they all show at once.
 - `d-validation-on-click` takes the plain group name, without mustaches.
 - A button that saves carries `d-event-single='true'` and `d-event-single-class='ppElementDisabled'`, or a double click saves twice.
+- Actions share the open record, so a quick click on another row can save to the wrong one. Copy `screenBusy` and `screenLockAction` from a recipe: the screen takes no click while an action runs, and is released when a request fails. Compare them as numbers: Drapo treats empty and `0` as the same value.
 - The cell of a lookup column holds a code. A disabled dropdown tree with the class `ppcDropdowntreeText` shows its name as text.
 - Set the page filters of a grid when it mounts with `dc-pagesdefaultvalues='34=5;6_codUser=ana'`: code of the page with `_` in place of `|`, then the value. Every worksheet of the screen needs the same values, or the totals and the rows disagree. A value the filter does not have is ignored and the first item is shown.
 - The signed-in user comes from `~/api/User/GetUserLogged` (`login`).
