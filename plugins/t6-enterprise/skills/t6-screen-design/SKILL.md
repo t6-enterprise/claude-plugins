@@ -24,7 +24,7 @@ The people who use these screens are finance teams and end users who get no trai
 
 | The user's task | Pattern | Recipe |
 |---|---|---|
-| Fill the rows of a period and submit them (timesheet, expenses, budget submission) | Period, total against target, grid, save and submit on one screen; a submitted period shows locked | `recipe-entry-workspace` |
+| Fill the rows of a period and submit them (timesheet, expenses, budget submission) | Period, total against target, grid, save and submit on one screen; a submitted period shows locked. It needs a page filter for the period: without one, ask for it before you drop the submit | `recipe-entry-workspace` |
 | Fill or edit many rows at once, nothing to submit (budget lines, prices) | Edit directly in the PowerPlanning grid | `recipe-grid-entry` |
 | Work on one record at a time with several fields | Split view: the list stays visible, the form opens beside it | `recipe-record-split` |
 | The same, when the user asks for the form to replace the list or to use the full page | List, then form: the record opens in place of the list and Back returns to it | `recipe-record-form` |
