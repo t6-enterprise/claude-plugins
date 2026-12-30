@@ -44,6 +44,7 @@ The people who use these screens are finance teams and end users who get no trai
 ## Look
 
 - Product classes only. No inline colours, fonts, borders or shadows, so the screen follows the light theme, the dark theme and the tenant's own theme. Inline style is for layout only (flex, gap, width, height).
+- For a look of the user's own, put the `<style>` block inside the root element of the screen: one placed before the root is dropped.
 - Reuse before building. Walk this ladder top down and stop at the first rung that fits:
   1. Use the component as is.
   2. Compose around it (cards, status and dialogs around the grid).
