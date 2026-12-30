@@ -2,6 +2,12 @@
 
 Connects Claude Code through the shared T6 Enterprise MCP service. After you sign in, Claude can use the tools your selected tenant exposes for Explorer, forms, data tables, workflows and scenarios. Each call runs with your T6 Enterprise permissions.
 
+## Screen design skill
+
+When you ask Claude for a screen on your tenant (a data-entry page, an approval list, a workspace for a role, a dashboard), the `t6-screen-design` skill loads on its own. The screen then uses the product components, follows the light, dark or custom theme of your tenant, and starts from a finished recipe. Ask for another look and you get that look.
+
+The recipes, and the current text of the guide, come from your tenant through the `read_guide` tool. On a tenant version without that tool, Claude uses the text shipped with the plugin.
+
 ## Sign in
 
 Open the list of MCP servers in Claude Code, choose the T6 Enterprise server and select **Authenticate**. Enter your company name or registered tenant address on the shared T6 Enterprise page. The service redirects only to the sign-in site of an enabled tenant. Sign in there and approve the consent request for Claude Code. You can review and revoke connected clients in T6 Enterprise under Profile, Options, External Access.

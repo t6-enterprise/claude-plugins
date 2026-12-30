@@ -1,8 +1,8 @@
 {
   "name": "t6-enterprise",
   "displayName": "T6 Enterprise",
-  "version": "1.0.3",
-  "description": "Connect to the shared T6 Enterprise MCP service, select your company at sign-in, and use the tools your tenant exposes with your T6 Enterprise permissions.",
+  "version": "1.1.0",
+  "description": "Connect to the shared T6 Enterprise MCP service, select your company at sign-in, and use the tools your tenant exposes with your T6 Enterprise permissions. Includes a skill that gives the screens you ask for the T6 Enterprise look and UX by default.",
   "author": {
     "name": "T6 Enterprise"
   },
