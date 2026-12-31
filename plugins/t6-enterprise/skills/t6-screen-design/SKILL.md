@@ -75,7 +75,7 @@ The people who use these screens are finance teams and end users who get no trai
 ## Behaviour
 
 - States: every block has an empty state, a loading state and an error message. A failed read already opens the product's error window. With no rows the screen still shows its header, its navigation and its primary action.
-- Open on what matters now. The default period or filter is the current one, decided by the data source, never "the first item of a list".
+- Open on what matters now. The default period or filter is the current one, decided by the data source, never "the first item of a list". Every recipe finds the current period of a period filter: keep its block `period`.
 - Load only what the screen shows: filter by the screen's period and the signed-in user, bound history with a time window, and after an action reload only the block that changed.
 - Actions are safe to repeat: a running action blocks a second click and shows progress; a bulk fill puts rows in the grid for review and does not save them; an irreversible step confirms in a dialog that names what it affects.
 - Check the screen as the role that will use it. Every data source it reads, visible or hidden, must be readable by that role.
