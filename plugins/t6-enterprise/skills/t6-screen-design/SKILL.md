@@ -91,6 +91,7 @@ The people who use these screens are finance teams and end users who get no trai
 - Actions share the open record, so a quick click on another row can save to the wrong one. Copy `screenBusy` and `screenLockAction` from a recipe: the screen takes no click while an action runs, and is released when a request fails. Compare them as numbers: Drapo treats empty and `0` as the same value.
 - The cell of a lookup column holds a code. A disabled dropdown tree with the class `ppcDropdowntreeText` shows its name as text.
 - Set the page filters of a grid when it mounts with `dc-pagesdefaultvalues='34=5;6_codUser=ana'`: code of the page with `_` in place of `|`, then the value. Every worksheet of the screen needs the same values, or the totals and the rows disagree. A value the filter does not have is ignored and the first item is shown.
+- `d-if` hides a grid and shows the same one again; it does not reload it. When a period or filter changes, save the rows, then write the new page value in every worksheet of the screen and call `ApplyPages` on each, as `recipe-entry-workspace` does. Otherwise rows are typed in the wrong period.
 - The signed-in user comes from `~/api/User/GetUserLogged` (`login`).
 - Two blocks that share the free height and swap by a condition go in one container, each with `position:absolute; inset:0`: a grid measures its height once, when it mounts.
 - A column the screen itself writes, such as a status, is shown but not typed in: `dc-readonlycolumns='5'` on the grid (zero-based positions).
