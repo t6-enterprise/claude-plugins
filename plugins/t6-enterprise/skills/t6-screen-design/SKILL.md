@@ -82,7 +82,7 @@ The people who use these screens are finance teams and end users who get no trai
 
 ## Page traps
 
-- `d-model` shows text in a `span` or a field, not in a `div`. Give each `d-for` a container of its own: it can remove the element after it.
+- `d-model` shows text in a `span` or a field, not in a heading, a `p` or a `div`: put a `span` inside them. Give each `d-for` a container of its own: it can remove the element after it.
 - Totals and counts come from the list source: `[TABLE_NAME].Aggregate.Count` and `.Aggregate.Columns.[n].Sum`. Add up rows in the page only for a part of them, such as one status, and only when the list loads every row.
 - A date picker writes to the record while it loads. Set `dc-initialize-model='false'`, or an untouched record counts as changed.
 - While the rows load, show the loader (`ppLoader`) with `d-if='!{{[TABLE_NAME].Rows.length}}'`, and put the class `ppCloak` and `d-cloak='ppCloak'` on every block whose texts or buttons depend on the rows, or they all show at once.
