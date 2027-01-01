@@ -101,7 +101,7 @@ The people who use these screens are finance teams and end users who get no trai
 
 ## With the draft
 
-Say in one line what you used as is, what you built around it, and anything that should be a product request. With a split view, add that the form can replace the list if the user prefers it. If the user cannot wait for a product feature, build a CMS workaround, say it is temporary and offer to write the request.
+Say in one line what you used as is, what you built around it, and anything that should be a product request. When no component or recipe does what was asked, such as a board with drag and drop, always offer to write that request. With a split view, add that the form can replace the list if the user prefers it. If the user cannot wait for a product feature, build a CMS workaround, say it is temporary and offer to write the request.
 
 ## Where to look things up
 
